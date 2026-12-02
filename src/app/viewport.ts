@@ -114,7 +114,9 @@ export class CadViewer extends LitElement {
 			const box = entries[0]?.contentRect;
 			if (box) this.resize(box.width, box.height);
 		});
-		this.observer.observe(this.renderRoot.querySelector("canvas") ?? this);
+		this.observer.observe(model);
+		const rect = model.getBoundingClientRect();
+		if (rect.width > 0 && rect.height > 0) this.resize(rect.width, rect.height);
 		this.invalidate();
 	}
 

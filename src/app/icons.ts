@@ -1,4 +1,5 @@
 import { svg } from "https://kit.thatsit.app/lit.js";
+export { TRASH_ICON as iconTrash } from "https://kit.thatsit.app/kit.js";
 
 // Icons, inlined rather than depended on: the app's CSP keeps the bundle self-contained, and svg markup
 // inside a shadow root must be built with lit's `svg` tag — `html` puts the nodes in the HTML namespace and
@@ -35,14 +36,6 @@ export const iconCut = frame(svg`
 	<path d="M4 8h16" />
 	<path d="M6 8v8h12V8" />
 	<path d="M4 12h16" />
-`);
-
-export const iconTrash = frame(svg`
-	<path d="M10 11v6" />
-	<path d="M14 11v6" />
-	<path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6" />
-	<path d="M3 6h18" />
-	<path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
 `);
 
 /** The four camera faces. Each is the unit cube seen from that direction, so the difference between them is

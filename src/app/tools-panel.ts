@@ -13,8 +13,8 @@ import type { Pending, Selection } from "./doc-state.ts";
 
 export type { Mode } from "./tools-model.ts";
 
-/** The icon for each id. Hand-drawn geometry, inlined: see src/app/icons.ts for why not a dependency. */
-const ICONS: Partial<Record<ToolId, typeof iconPencil>> = {
+/** The icon for each id. Hand-drawn CAD geometry, plus TRASH_ICON from @thatsit/kit. */
+const ICONS: Partial<Record<ToolId, typeof iconPencil | typeof iconTrash>> = {
 	sketch: iconPencil,
 	select: iconPointer,
 	extrude: iconBox,
